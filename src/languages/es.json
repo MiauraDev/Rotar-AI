@@ -1,72 +1,183 @@
 {
-    "navbar": {
-        "product": "Producto",
-        "solutions": "Soluciones",
-        "resources": "Recursos",
-        "pricing": "Precios",
-        "demo": "Reservar demo"
+  "navbar": {
+    "home": "Inicio",
+    "solutions": "Soluciones",
+    "templates": "Plantillas",
+    "testimonials": "Testimonios",
+    "demo": "Reservar demo"
+  },
+  "present": {
+    "title": "Tu asistente IA:\n \u00a0Atención [[experta\nde clientes]]",
+    "description": "Adopta la tecnología de chatbot con IA en una herramienta de comunicación respaldada por GPT-4 para ayudar a tus clientes, empoderar a tu equipo y reducir tu carga de trabajo.",
+    "guideTitle": "Guía: Manual de tutorial de Rotar AI",
+    "guideDescription": "Todo lo que necesitas para tus primeros pasos en los chatbots.",
+    "readArticle": "Leer artículo",
+    "watchTutorial": "Ver Tutorial",
+    "chatbot": "Chatbot",
+    "chatgpt": "Chat GPT 4",
+    "cardSubtitle": "Grandes empresas usan Rotar AI para sus servicios",
+    "cardTitle": "Atención al cliente con IA"
+  },
+  "about": {
+    "title": "Experiencia de\ncalidad\u200a[[excelente\npara clientes]]",
+    "description": "Adopta la tecnología de chatbot con IA en una herramienta de comunicación respaldada por GPT-4 para ayudar a tus clientes, empoderar a tu equipo y reducir tu carga de trabajo."
+  },
+  "gridAbout": {
+    "card1": {
+      "user": "James Kokolomel",
+      "message": "He olvidado mi contraseña",
+      "response": "No te preocupes, es algo común. Para restablecer tu contraseña, ve a la página de inicio de sesión, haz clic en ¿Olvidaste tu contraseña?, ingresa tu correo y sigue los pasos.",
+      "title": "96% más conversaciones con IA",
+      "description": "Nuestros chatbots y herramientas impulsados por IA están aquí para ayudarte."
     },
-    "present": {
-        "title": "El Aliado Ideal\n▚ IA para Atender\na tu Cliente",
-        "description": "Adopta la tecnología de chatbot con IA en una herramienta de comunicación respaldada por GPT-4 para ayudar a tus clientes, empoderar a tu equipo y reducir tu carga de trabajo.",
-        "guideTitle": "Guía: Manual de tutorial de Rotar AI",
-        "guideDescription": "Todo lo que necesitas para tus primeros pasos en los chatbots.",
-        "readArticle": "Leer artículo",
-        "watchTutorial": "Ver Tutorial",
-        "chatbot": "Chatbot",
-        "chatgpt": "Chat GPT 4",
-        "cardSubtitle": "Grandes empresas usan Rotar AI para sus servicios",
-        "cardTitle": "Servicio al cliente impulsado por IA"
+    "card2": {
+      "title": "Nuestro chat en vivo, siempre disponible",
+      "description": "Mejora la comunicación con chat en vivo en tiempo real."
     },
-    "about": {
-        "title": "Experimenta \n▚ Más Calidad\ncon Rotar ",
-        "description": "Adopta la tecnología de chatbot con IA en una herramienta de comunicación respaldada por GPT-4 para ayudar a tus clientes, empoderar a tu equipo y reducir tu carga de trabajo."
+    "card3": {
+      "title": "Centraliza tu comunicación",
+      "description": "Responde fácil los chats de todos tus canales desde una sola vista."
     },
-    "gridAbout": {
-        "card1": {
-            "user": "James Kokolomel",
-            "message": "He olvidado mi contraseña",
-            "response": "No te preocupes, es algo común. Para restablecer tu contraseña, ve a la página de inicio de sesión, haz clic en ¿Olvidaste tu contraseña?, ingresa tu correo y sigue los pasos.",
-            "title": "Impulsa tus chats un 96% con IA",
-            "description": "Nuestros chatbots y herramientas impulsados por IA están aqui ayudarte."
-        },
-        "card2": {
-            "title": "Siempre accesible con nuestro chat en vivo.",
-            "description": "Mejora la comunicación con chat en vivo en tiempo real."
-        },
-        "card3": {
-            "title": "Centraliza tu comunicación",
-            "description": "Responde fácil los chats de todos tus canales desde una sola vista."
-        },
-        "card4": {
-            "label": "Conversación\nEmpleado",
-            "title": "Obtén información de tu audiencia",
-            "description": "Las estadísticas brindan información útil sobre cómo los clientes interactúan con Rotar AI."
-        }
+    "card4": {
+      "label": "Conversación\nEmpleado",
+      "title": "Obtén información valiosa de tu audiencia",
+      "description": "Las estadísticas brindan información útil sobre cómo los clientes interactúan con Rotar AI."
+    }
+  },
+  "ourIntegrations": {
+    "title": "Automatiza tu flujo con nuestras integraciones",
+    "description": "Conecta Rotar AI con tus herramientas de atención al cliente, ventas, marketing y reclutamiento usando nuestra API, webhooks o integración con Zapier."
+  },
+  "advantage": {
+    "title": "[[Redefinir]] conversaciones\ny [[mejorar]] experiencia\nde usuario",
+    "description": "Durante todo el recorrido de compra de tu cliente, Rotar AI te permite sorprenderlo en cada etapa, desde su primera visita hasta la compra final.",
+    "button": "Comenzar",
+    "accordion": {
+      "engage": {
+        "title": "Conecta",
+        "description": "Acércate a los visitantes de forma proactiva con saludos personalizados del chatbot. Convierte visitas en oportunidades de venta."
+      },
+      "nurture": {
+        "title": "Cultiva",
+        "description": "Guía a los clientes hacia la compra con recomendaciones y ofertas personalizadas."
+      },
+      "qualify": {
+        "title": "Califica",
+        "description": "Genera y califica prospectos automáticamente. Transfiere leads con alta intención a tus vendedores en tiempo real para acortar el ciclo de ventas."
+      }
+    }
+  },
+  "startProject": {
+    "title": "Usa [[plantillas]]\npara empezar con\ntu proyecto",
+    "button": "Probar plantilla",
+    "allCategory": "Todas",
+    "categories": [
+      "E-Commerce",
+      "Educación",
+      "Salud",
+      "Finanzas",
+      "RR. HH.",
+      "Turismo"
+    ],
+    "templates": [
+      {
+        "id": "marketing",
+        "category": "E-Commerce",
+        "title": "Chatbot para Marketing",
+        "description": "Ofrece recomendaciones y procesa pedidos en un flujo conversacional fluido.",
+        "prompt": "¡Hola! ¿Qué productos recomiendas para nuestra campaña?",
+        "reply": "¡Claro! Aquí tienes 3 paquetes de alta conversión para tu tienda."
+      },
+      {
+        "id": "hr",
+        "category": "RR. HH.",
+        "title": "Chatbot para RR. HH.",
+        "description": "Encuentra talento e interactúa con candidatos de forma automatizada y cercana.",
+        "prompt": "¿Cuáles son las vacantes de ingeniería disponibles?",
+        "reply": "Tenemos 4 vacantes abiertas. Te comparto los requisitos y el enlace."
+      },
+      {
+        "id": "ecommerce",
+        "category": "Finanzas",
+        "title": "Chatbot para Finanzas",
+        "description": "Responde dudas de facturación y guía a tus clientes con seguridad 24/7.",
+        "prompt": "¿Cómo descargo mi estado de cuenta mensual?",
+        "reply": "Generé tu último estado de cuenta. Haz clic abajo para descargarlo."
+      },
+      {
+        "id": "education",
+        "category": "Educación",
+        "title": "Chatbot para Educación",
+        "description": "Asiste a estudiantes con inscripciones, horarios y soporte instantáneo.",
+        "prompt": "¿Cuándo inicia el próximo curso de fundamentos de IA?",
+        "reply": "Las inscripciones cierran el viernes y las clases inician el lunes."
+      },
+      {
+        "id": "healthcare",
+        "category": "Salud",
+        "title": "Chatbot para Salud",
+        "description": "Agenda citas médicas y comparte indicaciones previas automáticamente.",
+        "prompt": "Necesito reprogramar mi chequeo dental.",
+        "reply": "¡Sin problema! Hay horarios disponibles el martes 10:00 AM o jueves 3:30 PM."
+      },
+      {
+        "id": "tourism",
+        "category": "Turismo",
+        "title": "Chatbot para Turismo",
+        "description": "Recomienda itinerarios, confirma reservas y responde dudas de viaje al instante.",
+        "prompt": "¿Puedes planear un tour de 3 días para dos personas?",
+        "reply": "Aquí tienes un itinerario de 3 días con hotel y pases incluidos."
+      }
+    ]
+  },
+  "testimoni": {
+    "title": "Lo que empresas líderes\nopinan del producto",
+    "subtitle": "Únete al creciente número de empresas que han experimentado el impacto transformador de nuestros servicios de chatbot.",
+    "nextButton": "Siguiente testimonio",
+    "items": [
+      {
+        "name": "Molda Masi",
+        "role": "Estratega de Medios y Contenido",
+        "badge": "Gran Rendimiento",
+        "quote": "Me sorprendió el nivel de asistencia que recibí del chatbot de IA de ROTAR AI. Comprendió rápidamente mis preguntas y brindó respuestas precisas y útiles."
+      },
+      {
+        "name": "Elena Rostova",
+        "role": "Directora de Éxito del Cliente",
+        "badge": "96% Más Rápido",
+        "quote": "Integrar Rotar AI redujo nuestro tiempo de primera respuesta a segundos. Nuestro equipo ahora se enfoca en casos complejos mientras lo rutinario se resuelve solo."
+      },
+      {
+        "name": "Lucas Vance",
+        "role": "VP de Crecimiento",
+        "badge": "Mayor Conversión",
+        "quote": "Los flujos con GPT-4 convirtieron visitantes en demos calificadas de la noche a la mañana. La configuración tomó menos de una tarde sin fricciones."
+      }
+    ]
+  },
+  "takeControl": {
+    "title": "Toma el control de tu productividad\ncon un chatbot GPT-4 ahora",
+    "description": "Transforma tu Servicio al Cliente, Marketing y Ventas con el poder de los chatbots de IA impulsados por ChatGPT-4.",
+    "bookDemo": "Reservar Demo",
+    "contactUs": "Contáctanos"
+  },
+  "footer": {
+    "description": "Estamos a la vanguardia del desarrollo de chatbots con IA, revolucionando la forma en que las empresas se conectan con sus clientes.",
+    "copyright": "© 2026 Rotar AI. Todos los derechos reservados.",
+    "columns": {
+      "company": {
+        "title": "Empresa",
+        "links": ["Sobre Rotar AI", "Precios", "Demo"]
+      },
+      "resources": {
+        "title": "Recursos",
+        "links": ["Blog", "Guías", "Plantillas"]
+      },
+      "legal": {
+        "title": "Legal",
+        "links": ["Términos de Uso", "Política de Privacidad"]
+      }
     },
-    "ourIntegrations": {
-        "title": "Automatiza con nuestras integraciones",
-        "description": "Conecta Rotar AI con tus herramientas de atención al cliente, ventas, marketing y reclutamiento usando nuestra API, webhooks o integración con Zapier."
-    },
-        "advantage": {
-          "title": "Definiendo Conversaciones\n▚ y Mejorando la UX \ncon Rotar",
-          "description": "Durante todo el recorrido de compra de tu cliente, Rotar AI te permite sorprenderlo en cada etapa, desde su primera visita hasta la compra final.",
-          "button": "Comenzar",
-          "accordion": {
-            "engage": {
-              "title": "Interactúa",
-              "description": "Acércate a los visitantes de forma proactiva con saludos personalizados del chatbot. Convierte visitas en oportunidades de venta."
-            },
-            "nurture": {
-              "title": "Guía",
-              "description": "Guía a los clientes hacia la compra con recomendaciones y ofertas personalizadas."
-            },
-            "qualify": {
-              "title": "Califica",
-              "description": "Genera y califica prospectos automáticamente. Transfiere leads con alta intención a tus vendedores en tiempo real para acortar el ciclo de ventas."
-            }
-          }
-        }
-      
-      
+    "socials": ["Instagram", "LinkedIn", "Twitter", "GitHub"]
+  }
 }

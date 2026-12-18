@@ -1,14 +1,15 @@
 .about {
-    width: 84vw;
+    width: var(--section-width);
+    max-width: var(--section-max-width);
     height: auto;
     background-color: var(--white);
     margin: 0 auto;
-    border-radius: 52px;
+    border-radius: var(--radius-section);
     display: grid;
-    grid-template-columns: 40% 60%;
+    grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
     align-items: center;
     gap: 10px;
-    padding: 54px 62px;
+    padding: var(--section-padding-y) var(--section-padding-x);
     position: relative;
   }
   
@@ -23,21 +24,12 @@
     width: fit-content;
   }
   
-  .highlight2 {
-    position: absolute;
-    top: 140px;
-    left: -10px;
-    width: 94.4%;
-    height: auto;
-    z-index: 0;
-  }
-
   .decoration2{
     position: absolute;
-    top: 280px; 
-    right: 75px; 
-    z-index: 0; 
-    width: 23.5%; 
+    top: 190px;
+    right: 75px;
+    z-index: 0;
+    width: 23.5%;
     height: auto;
 }
   
@@ -55,3 +47,46 @@
   .containerGridAbout {
     width: 100%;
   }
+
+@media screen and (max-width: 1320px) {
+  .about {
+    width: min(84vw, var(--section-max-width));
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    padding: 36px;
+  }
+
+  .aboutcontainerright {
+    gap: 28px;
+  }
+
+  .aboutDescription {
+    margin: 18px 0 0;
+  }
+
+  .decoration2 {
+    top: 35%;
+    right: 7%;
+  }
+
+  .containerGridAbout {
+    min-width: 0;
+  }
+}
+
+@media screen and (max-width: 783px) {
+  .about {
+    width: calc(100% - 32px);
+    gap: 22px;
+    padding: 28px 20px;
+    border-radius: 30px;
+  }
+
+  .aboutDescription {
+    margin-top: 14px;
+  }
+
+  .decoration2 {
+    display: none;
+  }
+}

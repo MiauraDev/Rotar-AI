@@ -1,73 +1,183 @@
 {
-    "navbar": {
-        "product": "Product",
-        "solutions": "Solutions",
-        "resources": "Resources",
-        "pricing": "Pricing",
-        "demo": "Book a demo"
+  "navbar": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "templates": "Templates",
+    "testimonials": "Testimonials",
+    "demo": "Book a demo"
+  },
+  "present": {
+    "title": "The Ultimate AI\nCustomer [[Service\nCompanion]]",
+    "description": "Embrace AI chatbot technology in a GPT-4-supported communication tool to help your customers, empower your team, and reduce your workload.",
+    "guideTitle": "Guide: The Rotar AI Tutorial Hand Book",
+    "guideDescription": "Everything you need to know about the first steps in chatbots.",
+    "readArticle": "Read Article",
+    "watchTutorial": "Watch Tutorial",
+    "chatbot": "Chatbot",
+    "chatgpt": "Chat GPT 4",
+    "cardSubtitle": "Big companies use Rotar AI for their services",
+    "cardTitle": "AI-driven customer service"
+  },
+  "about": {
+    "title": "Deliver a high-\nquality [[customer\nexperience]]",
+    "description": "Embrace AI chatbot technology in a GPT-4-supported communication tool to help your customers, empower your team, and reduce your workload."
+  },
+  "gridAbout": {
+    "card1": {
+      "user": "James Kokolomel",
+      "message": "I’ve forgotten my password",
+      "response": "No worries, we’ve all been in a melancholy situation like that. To reset your password, go to the login page and click on Forgot Password? Then, enter the email address and follow it.",
+      "title": "Boost conversations 96% with AI",
+      "description": "Our AI-powered chatbots and automation tools are here to help."
     },
-    "present": {
-        "title": "The Ultimate AI Customer Service Companion",
-        "description": "Embrace AI chatbot technology in a GPT-4-supported communication tool to help your customers, empower your team, and reduce your workload.",
-        "guideTitle": "Guide: The Rotar AI Tutorial Hand Book",
-        "guideDescription": "Everything you need to know about the first steps in chatbots.",
-        "readArticle": "Read Article",
-        "watchTutorial": "Watch Tutorial",
-        "chatbot": "Chatbot",
-        "chatgpt": "Chat GPT 4",
-        "cardSubtitle": "Big companies use Rotar AI for their services",
-        "cardTitle": "AI-driven customer service"
+    "card2": {
+      "title": "Always accessible with our live chat.",
+      "description": "Enhance Communication with Real-Time Live Chat."
     },
-    "about": {
-        "title": "Deliver a high-quality customer experience",
-        "description": "Embrace AI chatbot technology in a GPT-4-supported communication tool to help your customers, empower your team, and reduce your workload."
+    "card3": {
+      "title": "Centralize Your Communication",
+      "description": "Easily respond to chats from all of your channels in one overview."
     },
-    "gridAbout": {
-        "card1": {
-            "user": "James Kokolomel",
-            "message": "I’ve forgotten my password",
-            "response": "No worries, we’ve all been in a melancholy situation like that. To reset your password, go to the login page and click on Forgot Password? Then, enter the email address and follow it.",
-            "title": "Boost conversations 96% with AI",
-            "description": "Our AI-powered chatbots and automation tools are here to help."
-        },
-        "card2": {
-            "title": "Always accessible with our live chat.",
-            "description": "Enhance Communication with Real-Time Live Chat."
-        },
-        "card3": {
-            "title": "Centralize Your Communication",
-            "description": "Easily respond to chats from all of your channels in one overview."
-        },
-        "card4": {
-            "label": "Conversation\nEmployee",
-            "title": "Gain valuable insights from your audience",
-            "description": "Statistics provide valuable insights into how customers interact with Rotar AI."
-        }
+    "card4": {
+      "label": "Conversation\nEmployee",
+      "title": "Gain valuable insights from your audience",
+      "description": "Statistics provide valuable insights into how customers interact with Rotar AI."
+    }
+  },
+  "ourIntegrations": {
+    "title": "Automate your workflow with our integrations",
+    "description": "Connect Rotar AI with your customer service, sales, marketing, and recruitment tools using our user-friendly API, webhooks, or Zapier integration."
+  },
+  "advantage": {
+    "title": "[[Redefining]] Conversations\nand [[Enhancing]] User\nexperience",
+    "description": "Throughout your customer's entire buying journey, Rotar AI allows you to delight them at every step, from their first visit to the final purchase.",
+    "button": "Get Started",
+    "accordion": {
+      "engage": {
+        "title": "Engage",
+        "description": "Reach out to visitors proactively using personalized chatbot greetings. Turn website visits into sales opportunities."
+      },
+      "nurture": {
+        "title": "Nurture",
+        "description": "Lead customers to a sale through recommended purchases and tailored offerings."
+      },
+      "qualify": {
+        "title": "Qualify",
+        "description": "Generate and qualify prospects automatically. Transfer high-intent leads to your sales reps in real time to shorten the sales cycle."
+      }
+    }
+  },
+  "startProject": {
+    "title": "Use [[templates]]\nto get started\nyour project",
+    "button": "Try this template",
+    "allCategory": "All",
+    "categories": [
+      "E-Commerce",
+      "Education",
+      "Health Care",
+      "Finance",
+      "HR",
+      "Tourism"
+    ],
+    "templates": [
+      {
+        "id": "marketing",
+        "category": "E-Commerce",
+        "title": "Chatbot for Marketing",
+        "description": "Provide recommendations and process orders inside a seamless conversational flow.",
+        "prompt": "Hi! Can you suggest top products for our spring campaign?",
+        "reply": "Sure! Here are 3 high-converting bundles tailored to your store."
+      },
+      {
+        "id": "hr",
+        "category": "HR",
+        "title": "Chatbot for HR",
+        "description": "Find talent and interact with candidates in an automated, human-friendly way.",
+        "prompt": "What are the open engineering roles right now?",
+        "reply": "We have 4 open roles! Let me share the requirements and quick apply link."
+      },
+      {
+        "id": "ecommerce",
+        "category": "Finance",
+        "title": "Chatbot for Finance",
+        "description": "Answer billing questions, verify invoices, and guide clients securely 24/7.",
+        "prompt": "How can I download my monthly tax statement?",
+        "reply": "I generated your latest statement. Click below to download the PDF."
+      },
+      {
+        "id": "education",
+        "category": "Education",
+        "title": "Chatbot for Education",
+        "description": "Assist students with course enrollment, schedules, and instant Q&A support.",
+        "prompt": "When does the next AI fundamentals cohort start?",
+        "reply": "Enrollment closes Friday and classes begin next Monday at 9:00 AM."
+      },
+      {
+        "id": "healthcare",
+        "category": "Health Care",
+        "title": "Chatbot for Health Care",
+        "description": "Schedule patient appointments and share pre-visit instructions automatically.",
+        "prompt": "I need to reschedule my dental checkup.",
+        "reply": "No problem! Available slots are Tuesday 10:00 AM or Thursday 3:30 PM."
+      },
+      {
+        "id": "tourism",
+        "category": "Tourism",
+        "title": "Chatbot for Tourism",
+        "description": "Recommend itineraries, confirm bookings, and answer traveler questions instantly.",
+        "prompt": "Can you plan a 3-day city tour for two?",
+        "reply": "Here is a curated 3-day itinerary with hotel and museum passes included."
+      }
+    ]
+  },
+  "testimoni": {
+    "title": "What top-tier companies\ntell about our product",
+    "subtitle": "Join the growing number of businesses and companies that have experienced the transformative impact of our chatbot services.",
+    "nextButton": "Next testimonial",
+    "items": [
+      {
+        "name": "Molda Masi",
+        "role": "Media & Content Strategist",
+        "badge": "Great Performance",
+        "quote": "I was amazed by the level of assistance I received from the AI Chatbot provided by ROTAR AI. It quickly understood my questions and provided accurate and helpful responses."
+      },
+      {
+        "name": "Elena Rostova",
+        "role": "Head of Customer Success",
+        "badge": "96% Faster Replies",
+        "quote": "Integrating Rotar AI cut our first-response time down to seconds. Our support agents now focus on complex cases while routine inquiries resolve automatically."
+      },
+      {
+        "name": "Lucas Vance",
+        "role": "VP of Growth",
+        "badge": "Higher Conversions",
+        "quote": "The GPT-4 workflows turned passive website visitors into qualified demos overnight. Setup took less than an afternoon with zero friction."
+      }
+    ]
+  },
+  "takeControl": {
+    "title": "Take control of your productivity\nwith a GPT-4 chatbot now",
+    "description": "Transform your Customer Service, Marketing, and Sales with the Power of ChatGPT-4-Driven AI Chatbots.",
+    "bookDemo": "Book a Demo",
+    "contactUs": "Contact us"
+  },
+  "footer": {
+    "description": "We are at the forefront of AI chatbot development, revolutionizing the way businesses engage with their customers.",
+    "copyright": "© 2026 Rotar AI. All Rights Reserved.",
+    "columns": {
+      "company": {
+        "title": "Company",
+        "links": ["About Rotar AI", "Pricing", "Demo"]
+      },
+      "resources": {
+        "title": "Resources",
+        "links": ["Blog", "Guides", "Templates"]
+      },
+      "legal": {
+        "title": "Legal",
+        "links": ["Terms of Use", "Privacy Policy"]
+      }
     },
-    "ourIntegrations": {
-        "title": "Automate your workflow with our integrations",
-        "description": "Connect Rotar AI with your customer service, sales, marketing, and recruitment tools using our user-friendly API, webhooks, or Zapier integration."
-     
-    },
-    
-        "advantage": {
-          "title": "Redefining Conversations and Enhancing User Experience",
-          "description": "Throughout your customer's entire buying journey, Rotar AI allows you to delight them at every step, from their first visit to the final purchase.",
-          "button": "Get Started",
-          "accordion": {
-            "engage": {
-              "title": "Engage",
-              "description": "Reach out to visitors proactively using personalized chatbot greetings. Turn website visits into sales opportunities."
-            },
-            "nurture": {
-              "title": "Nurture",
-              "description": "Lead customers to a sale through recommended purchases and tailored offerings."
-            },
-            "qualify": {
-              "title": "Qualify",
-              "description": "Generate and qualify prospects automatically. Transfer high-intent leads to your sales reps in real time to shorten the sales cycle."
-            }
-        }}
-        
-      
+    "socials": ["Instagram", "LinkedIn", "Twitter", "GitHub"]
+  }
 }

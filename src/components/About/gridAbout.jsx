@@ -1,29 +1,19 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { useTranslation } from 'react-i18next';
 
 import gridAboutStyles from './gridAbout.module.css';
-import user1 from '../../assets/images/user.jpg';
-import user2 from '../../assets/images/user1.jpg';
+import user1 from '../../assets/images/user-avatar.jpg';
+import user2 from '../../assets/images/user1-avatar.jpg';
 import whatsapp from '../../assets/icons/whatsapp.svg';
 import messenger from '../../assets/icons/messenger.svg';
 import instagram from '../../assets/icons/instagram.svg';
 import x from '../../assets/icons/x.svg';
 import rotar from '../../assets/icons/rotar.svg';
-import AOS from 'aos';
-import 'aos/dist/aos.css';
 import { CircularProgressbar } from 'react-circular-progressbar';
 import 'react-circular-progressbar/dist/styles.css';
 
 const GridAbout = () => {
   const { t } = useTranslation();
-
-  useEffect(() => {
-    AOS.init({
-      duration: 700,        
-      easing: 'ease-in-out', 
-      once: false           
-    });
-  }, []);
 
   return (
     <div className={gridAboutStyles.gridAbout}>
@@ -32,21 +22,21 @@ const GridAbout = () => {
         {/* Card 1 */}
         <div className={`${gridAboutStyles.card} ${gridAboutStyles.card1}`}>
           <div className={gridAboutStyles.userprofile}>
-            <div className={gridAboutStyles.user} data-aos="fade-left" data-aos-delay="100">
+            <div className={gridAboutStyles.user}>
               <div className={gridAboutStyles.ellipse}></div>
               <span className={gridAboutStyles.profileName}>{t('gridAbout.card1.user')}</span>
             </div>
-            <div className={gridAboutStyles.message} data-aos="fade-left" data-aos-delay="200">
+            <div className={gridAboutStyles.message}>
               {t('gridAbout.card1.message')}
             </div>
           </div>
 
           <div className={gridAboutStyles.userprofile}>
-            <div className={gridAboutStyles.rotar} data-aos="fade-right" data-aos-delay="100">
+            <div className={gridAboutStyles.rotar}>
               <div className={gridAboutStyles.ellipse}></div>
               <span className={gridAboutStyles.profileName}>Rotar Robot</span>
             </div>
-            <div className={gridAboutStyles.robotMessage} data-aos="fade-right" data-aos-delay="200">
+            <div className={gridAboutStyles.robotMessage}>
               {t('gridAbout.card1.response')}
             </div>
           </div>
@@ -71,21 +61,21 @@ const GridAbout = () => {
           </div>
 
           <div className={gridAboutStyles.chatWrapper}>
-            <div className={gridAboutStyles.chatPreview} data-aos="fade-up" data-aos-delay="150">
+            <div className={gridAboutStyles.chatPreview}>
               <div className={gridAboutStyles.chatTop}>
                 <div className={gridAboutStyles.ellipse}>
-                  <img src={user1} alt="avatar" />
+                  <img src={user1} alt="avatar" loading="lazy" decoding="async" />
                 </div>
                 <div className={gridAboutStyles.chatLineShort}></div>
               </div>
               <div className={gridAboutStyles.chatLineFull}></div>
             </div>
 
-            <div className={gridAboutStyles.chatPreviewWrapper} data-aos="fade-up" data-aos-delay="200">
+            <div className={gridAboutStyles.chatPreviewWrapper}>
               <div className={gridAboutStyles.chatPreview}>
                 <div className={gridAboutStyles.chatTop}>
                   <div className={gridAboutStyles.ellipse}>
-                    <img src={user2} alt="avatar" />
+                    <img src={user2} alt="avatar" loading="lazy" decoding="async" />
                   </div>
                   <div className={gridAboutStyles.chatLineShort}></div>
                 </div>
@@ -146,7 +136,7 @@ const GridAbout = () => {
                     fill: '#101010',
                     fontSize: '21.5px',
                     fontWeight: 700,
-                    fontFamily: 'IBM Plex Sans, sans-serif'
+                    fontFamily: 'Inter, sans-serif'
                   }
                 }}
               />

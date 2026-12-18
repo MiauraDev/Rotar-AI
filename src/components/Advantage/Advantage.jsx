@@ -1,8 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import styles from './Advantage.module.css';
-import highlight from '../../assets/shapes/highlight3.svg';
+import { HighlightedText } from '../common/HighlightedText';
 import arrow from '../../assets/icons/arrow-up-right-white.svg';
 import decoration3 from '../../assets/shapes/decoration3.svg';
 
@@ -13,15 +13,9 @@ import chat4 from '../../assets/images/chatmode4.svg';
 import chat5 from '../../assets/images/chatmode5.svg';
 import chat6 from '../../assets/images/chatmode6.svg';
 
-import AOS from 'aos';
-
 const Advantage = () => {
   const { t, i18n } = useTranslation();
   const [activeAccordion, setActiveAccordion] = useState('engage');
-
-  useEffect(() => {
-    AOS.init({ duration: 600 });
-  }, []);
 
   const handleAccordionClick = (section) => {
     setActiveAccordion(section);
@@ -35,7 +29,7 @@ const Advantage = () => {
   };
 
   return (
-    <div className={styles.advantage}>
+    <div id="solutions" className={styles.advantage}>
       <div className={styles.advantageTop}>
         <div className={styles.textSection}>
           <p>{t('advantage.description')}</p>
@@ -46,14 +40,12 @@ const Advantage = () => {
         </div>
 
         <div className={styles.title}>
-          <img src={highlight} alt="highlight" className={styles.highlightText} />
           <img src={decoration3} alt="decoration3" className={styles.decoration3} />
           <h1>
-            {t('advantage.title').split('\n').map((line, index) => (
-              <React.Fragment key={index}>
-                {line}<br />
-              </React.Fragment>
-            ))}
+            <HighlightedText
+              text={t('advantage.title')}
+              shape="advantage"
+            />
           </h1>
         </div>
       </div>
@@ -87,13 +79,14 @@ const Advantage = () => {
           </div>
 
           <div className={styles.illustrations}>
-            <img
-              src={getImageBySection()}
-              alt="Chatbot Illustration"
-              className={styles.illustrationImage}
-              data-aos="fade-up"
-              data-aos-anchor-placement="bottom-bottom"
-            />
+            <div className={`${styles.illustrationMotion} reveal`}>
+              <img
+                key={`${activeAccordion}-${i18n.language}`}
+                src={getImageBySection()}
+                alt="Chatbot Illustration"
+                className={styles.illustrationImage}
+              />
+            </div>
           </div>
         </div>
       </div>

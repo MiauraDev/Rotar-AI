@@ -1,5 +1,3 @@
-import './App.css';
-import 'normalize.css';
 import { Header } from './components/Header/Header';
 import { Present } from './components/Present/Present';
 import { Companies } from './components/Companies/Companies';
@@ -9,20 +7,17 @@ import { TakeControl } from './components/TakeControl/TakeControl';
 import { StartProject } from './components/StartProject/StartProject';
 import { Testimoni } from './components/Testimoni/Testimoni';
 import { Footer } from './components/Footer/Footer';
-import 'aos/dist/aos.css';
 
 function App() {
-  
-
   return (
     <>
-      <Header />  
+      <Header />
       <Present />
       <Companies />
       <About />
       <Advantage />
-      <TakeControl />
       <StartProject />
+      <TakeControl />
       <Testimoni />
       <Footer />
     </>
@@ -30,4 +25,3 @@ function App() {
 }
 
 export default App
-

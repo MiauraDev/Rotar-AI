@@ -1,0 +1,197 @@
+.testimoni {
+  width: var(--section-width);
+  max-width: var(--section-max-width);
+  margin: var(--section-gap) auto 0;
+  background-color: var(--white);
+  border-radius: var(--radius-section);
+  padding: var(--section-padding-y) var(--section-padding-x);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.headerRow {
+  display: grid;
+  grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
+  gap: var(--space-lg);
+  align-items: end;
+}
+
+.title {
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.contentRow {
+  display: grid;
+  grid-template-columns: minmax(0, 38fr) minmax(0, 62fr);
+  gap: var(--space-lg);
+  align-items: stretch;
+}
+
+.portraitCard {
+  position: relative;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  min-height: 360px;
+  background-color: var(--background);
+}
+
+.portraitImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.portraitOverlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: var(--space-lg) var(--space-md) var(--space-md);
+  background: linear-gradient(to top, rgba(16, 16, 16, 0.85), rgba(16, 16, 16, 0));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.personName {
+  color: var(--white);
+  font-size: var(--font-section);
+  font-weight: 600;
+}
+
+.personRole {
+  color: var(--text-light-muted);
+  font-size: var(--font-small);
+}
+
+.quoteColumn {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.quoteCard {
+  flex: 1;
+  background-color: var(--primary);
+  border-radius: var(--radius-card);
+  padding: var(--space-xl) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-lg);
+}
+
+.badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  background-color: var(--white);
+  color: var(--black);
+  border-radius: var(--radius-pill);
+  padding: var(--space-2xs) var(--space-sm);
+  font-size: var(--font-small);
+  font-weight: 600;
+}
+
+.badgeIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badgeIcon img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.quoteText {
+  font-size: var(--font-card-title);
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--black);
+}
+
+.controlsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.counterPill {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: var(--space-xs) var(--space-md);
+  font-size: var(--font-small);
+  font-weight: 600;
+  color: var(--black);
+}
+
+.nextButton {
+  background-color: var(--black);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 16px var(--space-lg);
+  font-family: var(--font-family);
+  font-size: var(--font-button);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.nextButton:hover {
+  background-color: var(--black-secondary);
+}
+
+.nextButton img {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.nextButton:hover img {
+  transform: translate(3px, -3px);
+}
+
+@media screen and (max-width: 1024px) {
+  .headerRow,
+  .contentRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-md);
+  }
+
+  .portraitCard {
+    min-height: 300px;
+    max-height: 380px;
+  }
+}
+
+@media screen and (max-width: 783px) {
+  .testimoni {
+    gap: var(--space-lg);
+  }
+
+  .quoteCard {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .nextButton {
+    padding: 12px var(--space-md);
+  }
+}

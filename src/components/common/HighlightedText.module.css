@@ -1,0 +1,169 @@
+.highlight {
+  position: relative;
+  background-color: var(--secondary);
+  border-radius: 0.32em;
+  padding: 0.10em 0.17em;
+  margin: 0 -0.17em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.titleShape {
+  display: block;
+  position: relative;
+  isolation: isolate;
+}
+
+/* Adjust these per title and breakpoint to move or resize its SVG. */
+.titleShape::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: var(--shape-top, auto);
+  right: var(--shape-right, auto);
+  bottom: var(--shape-bottom, auto);
+  left: var(--shape-left, auto);
+  width: var(--shape-width);
+  height: var(--shape-height);
+  background: var(--shape-image) left top / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.shapeHighlight {
+  position: relative;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  filter: none;
+}
+
+.highlightMultiline {
+  white-space: pre-line;
+}
+
+.titleShapePresent {
+  --shape-image: url('../../assets/shapes/highlight.svg');
+}
+
+.titleShapeAbout {
+  --shape-image: url('../../assets/shapes/highlight2.svg');
+}
+
+.titleShapeAdvantage {
+  --shape-image: url('../../assets/shapes/highlight3.svg');
+}
+
+@media screen and (min-width: 1441px) {
+  .titleShapePresent {
+    --shape-left: -0.08em;
+    --shape-width: 8.84em;
+    --shape-height: 2.68em;
+    --shape-top: 1.54em;
+  }
+
+  .titleShapeAbout {
+    --shape-left: 0;
+    --shape-width: 8.2em;
+    --shape-height: 2.94em;
+    --shape-top: 1.4em;
+    --shape-right: 1.5em;
+    --shape-bottom: 8em;
+    font-size: clamp(2.5rem, 3.6vw, 4rem);
+  }
+
+  .titleShapeAdvantage {
+    --shape-left: 0;
+    --shape-width: 7.5em;
+    --shape-height: 3.05em;
+    --shape-top: 0;
+    --shape-right: auto;
+    --shape-bottom: auto;
+  }
+}
+
+@media screen and (min-width: 1025px) and (max-width: 1440px) {
+  .titleShapePresent {
+    --shape-left: -0.058em;
+    --shape-width: 8.76em;
+    --shape-height: 3.48em;
+    --shape-top: 1.12em;
+    --shape-bottom: auto;
+    font-size: clamp(2.25rem, 3.8vw, 3rem);
+  }
+
+  .titleShapeAbout {
+    --shape-width: 8.5em;
+    --shape-height: 3.05em;
+    --shape-top: 1.4em;
+    --shape-right: auto;
+    --shape-bottom: auto;
+  }
+
+  .titleShapeAdvantage {
+    --shape-width: 7.2em;
+    --shape-height: 2.92em;
+    --shape-top: 0;
+    --shape-right: auto;
+    --shape-bottom: auto;
+  }
+}
+
+@media screen and (min-width: 784px) and (max-width: 1024px) {
+  .titleShapePresent {
+    --shape-width: 8.78em;
+    --shape-height: 3.18em;
+    --shape-top: 1.28em;
+    --shape-bottom: auto;
+    font-size: clamp(1.9rem, 4vw, 2.4rem);
+    --shape-left: -0.056em;
+  }
+
+  .titleShapeAbout {
+    --shape-width: 8em;
+    --shape-height: 2.87em;
+    --shape-top: 1.4em;
+    --shape-right: auto;
+    --shape-bottom: auto;
+  }
+
+  .titleShapeAdvantage {
+    --shape-width: 6.8em;
+    --shape-height: 2.76em;
+    --shape-top: 0;
+    --shape-right: auto;
+    --shape-bottom: auto;
+    font-size: clamp(1.7rem, 3.4vw, 1.9rem);
+  }
+}
+
+@media screen and (max-width: 783px) {
+  .titleShapePresent {
+    --shape-width: 8.85em;
+    --shape-height: 3.2em;
+    --shape-top: 1.24em;
+    --shape-bottom: auto;
+    --shape-left: -0.1em;
+      line-height: 1.4;
+  }
+
+  .titleShapeAbout {
+    --shape-width: 9em;
+    --shape-height: 3.23em;
+    --shape-top: 1.4em;
+    --shape-right: auto;
+    --shape-bottom: auto;
+    --shape-left: 0;
+    line-height: 1.5;
+  }
+
+  .titleShapeAdvantage {
+    --shape-width: 7.5em;
+    --shape-height: 3.05em;
+    --shape-top: 0;
+    --shape-right: auto;
+    --shape-bottom: auto;
+    --shape-left: 0;
+    font-size: clamp(1.8rem, 6vw, 2.1rem);
+    line-height: 1.5;
+  }
+}

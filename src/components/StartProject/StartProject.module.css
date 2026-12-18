@@ -1,0 +1,201 @@
+.startProject {
+  width: var(--section-width);
+  max-width: var(--section-max-width);
+  margin: var(--section-gap) auto 0;
+  display: grid;
+  grid-template-columns: minmax(0, 36fr) minmax(0, 64fr);
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.title {
+  margin: 0;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.chip {
+  background-color: transparent;
+  color: var(--black);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: var(--space-xs) var(--space-md);
+  font-family: var(--font-family);
+  font-size: var(--font-small);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.chip:hover {
+  border-color: var(--black);
+  background-color: var(--white);
+}
+
+.chipActive {
+  background-color: var(--black);
+  color: var(--white);
+  border-color: var(--black);
+}
+
+.chipActive:hover {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.rightColumn {
+  min-width: 0;
+}
+
+.cardsTrack {
+  display: flex;
+  gap: var(--grid-gap);
+  overflow-x: auto;
+  padding-bottom: var(--space-xs);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-subtle) transparent;
+}
+
+.cardsTrack::-webkit-scrollbar {
+  height: 6px;
+}
+
+.cardsTrack::-webkit-scrollbar-thumb {
+  background-color: var(--border-subtle);
+  border-radius: var(--radius-pill);
+}
+
+.templateCard {
+  flex: 0 0 clamp(275px, 24vw, 330px);
+  scroll-snap-align: start;
+  background-color: var(--white);
+  border-radius: var(--radius-card-sm);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.previewBox {
+  background-image: url('../../assets/images/background-chatmode.svg');
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-chip);
+  padding: var(--space-md) var(--space-sm);
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-xs);
+}
+
+.chatBubbleUser {
+  align-self: flex-start;
+  max-width: 88%;
+  background-color: var(--white);
+  color: var(--black);
+  font-size: var(--font-small);
+  line-height: 1.4;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-chip);
+  box-shadow: var(--shadow-soft);
+}
+
+.chatBubbleBot {
+  align-self: flex-end;
+  max-width: 88%;
+  background-color: var(--primary);
+  color: var(--black);
+  font-size: var(--font-small);
+  font-weight: 500;
+  line-height: 1.4;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-chip);
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.cardTitle {
+  font-size: var(--font-section);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--black);
+  margin: 0;
+}
+
+.cardDescription {
+  font-size: var(--font-card-body);
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.templateButton {
+  width: 100%;
+  height: 52px;
+  background-color: var(--black);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-family);
+  font-size: var(--font-button);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.templateButton:hover {
+  background-color: var(--black-secondary);
+}
+
+.templateButton img {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.templateButton:hover img {
+  transform: translate(3px, -3px);
+}
+
+@media screen and (max-width: 1024px) {
+  .startProject {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-lg);
+  }
+}
+
+@media screen and (max-width: 783px) {
+  .templateCard {
+    flex: 0 0 82%;
+    padding: var(--space-sm);
+  }
+
+  .previewBox {
+    min-height: 170px;
+  }
+
+  .templateButton {
+    height: 46px;
+  }
+}
